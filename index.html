@@ -912,6 +912,13 @@ document.addEventListener("DOMContentLoaded",showGoogleAdminControls);
   <strong>Admin security:</strong> maximum 5 failed admin login attempts per day. After the fifth failed attempt, admin access is locked for 24 hours with a live countdown timer.
   This browser-only protection is an additional barrier, not a replacement for server-side authentication, HTTPS, rate limiting, and a protected database.
 </div>
-
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script>
+  const supabaseClient = supabase.createClient(
+    "https://ttyivzqpezqgnlmkklki.supabase.co",
+    "sb_publishable_CcfB1CXdyUi_xx3WogA43Q_j6ekOTG8"
+  );
+  console.log("Supabase Connected!");
+</script>
 </body>
 </html>
